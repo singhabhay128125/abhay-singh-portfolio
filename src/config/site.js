@@ -25,8 +25,7 @@ export const siteConfig = {
     location: 'Gorakhpur, Uttar Pradesh, India',
     shortLocation: 'Gorakhpur, India',
     portrait: '/abhay.jpg',
-    resumeUrl:
-      'https://drive.google.com/file/d/17q30_pl6C6NljHR_vQCXHgss59YpLExl/view?usp=sharing',
+    resumeUrl: '/Abhay%20Singh%20Resume.pdf',
     verifiedDetails: [
       { id: 'name', label: 'Name', value: 'Abhay Singh' },
       { id: 'degree', label: 'Education', value: "B.Tech CSE (AI & ML) '29 @AKTU" },

@@ -4,3 +4,7 @@ dist-ssr
 *.local
 .vercel
 .DS_Store
+
+.env
+.env.*
+!.env.example
