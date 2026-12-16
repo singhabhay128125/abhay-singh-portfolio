@@ -67,9 +67,9 @@ export const projectsData = [
     frameLabel: 'PYQ HUB · WEB APP',
     role: 'Team Leader (3 members)',
     year: '2026',
-    summary: 'Find. View. Download. Prepare — structured past-paper platform deployed live.',
+    summary: 'Find. View. Download. Prepare — structured past-paper platform.',
     description:
-      'Led a 3-member college mini project team to build a centralized platform for finding and downloading previous year question papers across school boards (10th & 12th UP Board), university courses (BTech, BA, BSc, BCom, MTech), SSC, and Railway exams. Planned the student registration workflow, frontend UI/UX, browsing flow (Category → Course → Subject → Year → PDF), and admin panel—deployed live at pyqhubs.netlify.app.',
+      'Led a 3-member college mini project team to build a centralized platform for finding and downloading previous year question papers across school boards (10th & 12th UP Board), university courses (BTech, BA, BSc, BCom, MTech), SSC, and Railway exams. Planned the student registration workflow, frontend UI/UX, browsing flow (Category → Course → Subject → Year → PDF), and admin panel.',
     highlights: [
       'Structured drill-down browsing: Category → Course → Subject → Year → PDF',
       'Embedded in-browser PDF viewer, reading progress tracker, and clean offline downloads',
@@ -92,7 +92,7 @@ export const projectsData = [
         caption: 'Platform Overview & Online PDF Viewer Features',
       },
     ],
-    liveUrl: 'https://pyqhubs.netlify.app',
+    liveUrl: '',
     sourceUrl: '',
     featured: true,
   },
