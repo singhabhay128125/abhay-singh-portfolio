@@ -11,7 +11,7 @@ export const siteConfig = {
     displayName: 'Abhay',
     monogram: 'AS',
     profession: 'CSE (AI & ML) | Full Stack & Python Developer',
-    roleLine2: 'Google Student Ambassador • SIH 2026 Team Leader',
+    roleLine2: 'Google Student Ambassador',
     availability: 'Open to AI/ML & SWE Internships',
     headline: 'Abhay',
     intro:

@@ -27,14 +27,14 @@ export default function Experience({ motionEnabled }) {
             </h2>
           </div>
           <p className="max-w-[440px] text-[0.95rem] text-[#a09c9a] leading-relaxed">
-            Campus leadership, national hackathon team direction, formal engineering education, and
+            Campus leadership, student community initiatives, formal engineering education, and
             verified AI certifications.
           </p>
         </div>
 
         {/* Leadership & Campus Roles Grid */}
         {preferences.showExperience && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {leadershipExperience.map((exp, idx) => (
               <BlueprintFrame
                 key={exp.id}

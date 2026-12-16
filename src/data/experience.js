@@ -64,19 +64,6 @@ export const leadershipExperience = [
     ],
   },
   {
-    id: 'sih-2026-lead',
-    role: 'Team Leader — KisanSetu (SIH 2026)',
-    organization: 'Smart India Hackathon • PS ID 26032',
-    meta: '6-Member Team • 2026',
-    type: 'Hackathon',
-    summary:
-      'Leading a 6-member squad on a Smart Automation problem statement to digitise farmer registration and mandi procurement queues.',
-    highlights: [
-      'Shortlisted for Round 2 of internal SIH 2026 selection by KIPM Innovators Foundation',
-      'Built working FastAPI + Cloud Firestore prototype with live queue board & multi-language UI',
-    ],
-  },
-  {
     id: 'mygov-ambassador',
     role: 'Campus Ambassador',
     organization: 'MyGov (Government of India)',
@@ -128,7 +115,6 @@ export const educationData = [
 
 export const achievementsAndCertifications = {
   achievements: [
-    'Shortlisted for Round 2 of the internal SIH 2026 selection by KIPM Innovators Foundation.',
     'Qualified for Stage 2 mentorship and evaluation in Master Mentors Geo-Enabling Indian Scholars (MMGEIS).',
   ],
   training: [
